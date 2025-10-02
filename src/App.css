@@ -1,0 +1,7 @@
+.app-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f1f8e9, #e3f2fd);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}

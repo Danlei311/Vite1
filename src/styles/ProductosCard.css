@@ -1,0 +1,25 @@
+.card {
+  border: none;
+  border-radius: 15px;
+  transition: transform 0.3s ease-in-out;
+  background: white;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card-title {
+  font-weight: bold;
+  color: #0d47a1;
+}
+
+.btn-warning {
+  background-color: #ffca28;
+  border: none;
+}
+
+.btn-danger {
+  background-color: #e53935;
+  border: none;
+}
