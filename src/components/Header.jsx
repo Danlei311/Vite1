@@ -13,7 +13,7 @@ function Header() {
               <h1 className="header-title mb-0">Gestor de Productos</h1>
             </div>
             <p className="header-subtitle mb-0">
-              Administra tu inventario de manera simple y elegante
+              Administra tu inventario
             </p>
           </div>
         </div>
